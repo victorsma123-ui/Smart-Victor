@@ -1,0 +1,7 @@
+{
+  "name": "Copy of CodeQuest: Robot Adventure",
+  "description": "An interactive coding game for kids that teaches logic, sequencing, and loops through a fun robot-driven adventure guided by an AI mentor.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
